@@ -1,0 +1,7 @@
+This is a sample text file.
+You can use it for testing file operations such as reading, writing, and hashing.
+
+Example data:
+- Line 1: Hello World!
+- Line 2: Python is great for automation.
+- Line 3: End of sample file.
